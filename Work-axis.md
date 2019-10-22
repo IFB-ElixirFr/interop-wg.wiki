@@ -1,5 +1,5 @@
 # WAVES: a Web Application for Versatile Enhanced Bioinformatic Services
-(Waves)[http://www.atgc-montpellier.fr/waves/]
+[Waves](http://www.atgc-montpellier.fr/waves/)
 
 ## Proof of concept of structured data implementation
 
