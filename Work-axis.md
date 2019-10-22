@@ -8,12 +8,25 @@ Testing implementations of structured data in Waves web page using:
 * [Microdata](https://www.w3.org/TR/microdata/)
 * [JSON-LD](https://structuredseo.com/how-to-markup-structured-data-with-json-ld/) in <script></script>
 
+Uppon testing, we are thinking that it is easier to use JSON-LD for a first implementation in an already existing web application.
+
 ### Ontology used
 First, we are testing basic implementation of [Schema.org](https://schema.org) Ontology.  
-We are looking forward to use [BioSchema.org](https://bioschemas.org) which is more domain specific
+We are looking forward to use [BioSchema.org](https://bioschemas.org) which is more domain specific.
+
+### First implementation
+
+At the time we are in discussion to determine which classes, properties and associated values we will first implement.
+
+Classe and preperties used:
+*[SoftwareApplication](https://schema.org/SoftwareApplication)
+    *[name](https://schema.org/name): Waves
+    *[description](https://schema.org/description): 
+    *[applicationCategory](https://schema.org/applicationCategory): WebApp ?
+    *[operatingSystem](https://schema.org/operatingSystem): Linux ?
 
 # FAIRMetrics
 
 # IFB Catalog
 
-# Survey about needs about FAIRdata for IFB platforms in France
+# Survey about needs and practices concerning FAIRdata of IFB platforms in France
