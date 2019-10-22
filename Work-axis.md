@@ -5,12 +5,12 @@
 
 ### Type of implementation
 Testing implementations of structured data in Waves web page using:
-* (Microdata)[https://www.w3.org/TR/microdata/]
-* (JSON-LD)[https://structuredseo.com/how-to-markup-structured-data-with-json-ld/] in <script></script>
+* [Microdata](https://www.w3.org/TR/microdata/)
+* [JSON-LD](https://structuredseo.com/how-to-markup-structured-data-with-json-ld/) in <script></script>
 
 ### Ontology used
-First, we are testing basic implementation of (Schema.org)[https://schema.org] Ontology.  
-We are looking forward to use (BioSchema.org)[https://bioschemas.org] which is more domain specific
+First, we are testing basic implementation of [Schema.org](https://schema.org) Ontology.  
+We are looking forward to use [BioSchema.org](https://bioschemas.org) which is more domain specific
 
 # FAIRMetrics
 
