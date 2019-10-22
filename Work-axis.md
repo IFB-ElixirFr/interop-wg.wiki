@@ -20,10 +20,10 @@ At the time we are in discussion to determine which classes, properties and asso
 
 Classe and preperties used:
 *[SoftwareApplication](https://schema.org/SoftwareApplication)
-    *[name](https://schema.org/name): Waves
-    *[description](https://schema.org/description): 
-    *[applicationCategory](https://schema.org/applicationCategory): WebApp ?
-    *[operatingSystem](https://schema.org/operatingSystem): Linux ?
+    -[name](https://schema.org/name): Waves
+    -[description](https://schema.org/description): 
+    -[applicationCategory](https://schema.org/applicationCategory): WebApp ?
+    -[operatingSystem](https://schema.org/operatingSystem): Linux ?
 
 # FAIRMetrics
 
