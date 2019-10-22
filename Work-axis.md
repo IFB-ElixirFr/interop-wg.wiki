@@ -19,11 +19,11 @@ We are looking forward to use [BioSchema.org](https://bioschemas.org) which is m
 At the time we are in discussion to determine which classes, properties and associated values we will first implement.
 
 Classe and preperties used:
-*[SoftwareApplication](https://schema.org/SoftwareApplication)
-    -[name](https://schema.org/name): Waves
-    -[description](https://schema.org/description): 
-    -[applicationCategory](https://schema.org/applicationCategory): WebApp ?
-    -[operatingSystem](https://schema.org/operatingSystem): Linux ?
+* [SoftwareApplication](https://schema.org/SoftwareApplication)
+    - [name](https://schema.org/name): Waves
+    - [description](https://schema.org/description): 
+    - [applicationCategory](https://schema.org/applicationCategory): WebApp ?
+    - [operatingSystem](https://schema.org/operatingSystem): Linux ?
 
 # FAIRMetrics
 
