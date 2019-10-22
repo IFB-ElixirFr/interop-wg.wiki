@@ -39,6 +39,7 @@ Resources tested:
 
 ## Script developped to call FAIRMetrics using smartapi
 
+https://github.com/IFB-ElixirFr/interop-wg/tree/master/fairmetrics_interface_tests
 
 # IFB Catalog
 
