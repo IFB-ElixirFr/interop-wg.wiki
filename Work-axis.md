@@ -29,6 +29,17 @@ Classe and preperties used:
 # FAIRMetrics
 [FAIRMetrics](https://github.com/FAIRMetrics/Metrics)
 
+## Testing FAIRMetrics evaluating many DOIs/URLs from different resources
+
+Resources tested:
+* Zenodo
+* Pubmed
+* PANGEAE
+* Uniprot 
+
+## Script developped to call FAIRMetrics using smartapi
+
+
 # IFB Catalog
 
 # Survey about needs and practices concerning FAIRdata of IFB platforms in France
