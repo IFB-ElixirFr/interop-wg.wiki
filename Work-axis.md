@@ -22,6 +22,7 @@ Classe and preperties used:
 * [SoftwareApplication](https://schema.org/SoftwareApplication)
     - [name](https://schema.org/name): Waves
     - [description](https://schema.org/description): 
+    - [url](https://schema.org/url): http://www.atgc-montpellier.fr/waves/
     - [applicationCategory](https://schema.org/applicationCategory): WebApp ?
     - [operatingSystem](https://schema.org/operatingSystem): Linux ?
 
