@@ -27,7 +27,11 @@ Classe and preperties used:
     - [operatingSystem](https://schema.org/operatingSystem): Linux ?
 
 # FAIRMetrics
-[FAIRMetrics](https://github.com/FAIRMetrics/Metrics)
+
+## Resources
+
+[FAIRMetrics Github](https://github.com/FAIRMetrics/Metrics)
+[FAIRMetrics publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6018520/)
 
 ## Testing FAIRMetrics evaluating many DOIs/URLs from different resources
 
