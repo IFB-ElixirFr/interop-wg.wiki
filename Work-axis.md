@@ -56,6 +56,7 @@ https://github.com/IFB-ElixirFr/interop-wg/tree/master/fairmetrics_interface_tes
 ### Description
 
 Online tool to evaluate a GUID (DOI, etc) giving and ORCiD to be associated with the evaluation
+[FAIR Evaluation Services](https://fairsharing.github.io/FAIR-Evaluator-FrontEnd/#!/collections/new/evaluate)
 
 ### Github
 
