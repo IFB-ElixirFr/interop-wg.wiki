@@ -30,8 +30,13 @@ Classe and preperties used:
 
 ## Resources
 
+### Github
 [FAIRMetrics Github](https://github.com/FAIRMetrics/Metrics)
-[FAIRMetrics publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6018520/)
+
+### Publications
+
+[A design framework and exemplar metrics for FAIRness](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6018520/)
+[Evaluating FAIR maturity through a scalable, automated, community-governed framework.](https://www.ncbi.nlm.nih.gov/pubmed/31541130)
 
 ## Testing FAIRMetrics evaluating many DOIs/URLs from different resources
 
