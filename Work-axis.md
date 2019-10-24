@@ -51,6 +51,18 @@ Resources tested:
 
 https://github.com/IFB-ElixirFr/interop-wg/tree/master/fairmetrics_interface_tests
 
+## FAIR Evaluation Services
+
+### Description
+
+Online tool to evaluate a GUID (DOI, etc) giving and ORCiD to be associated with the evaluation
+
+### Github
+
+[FAIRsharing/FAIR-Evaluator-FrontEnd](https://github.com/FAIRsharing/FAIR-Evaluator-FrontEnd)
+
+Uses AngularJS Web Framework
+
 # IFB Catalog
 
 Working on the implementation of structured and linked data in the IFB resources catalog.
