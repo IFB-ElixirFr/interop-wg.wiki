@@ -43,4 +43,14 @@ https://github.com/IFB-ElixirFr/interop-wg/tree/master/fairmetrics_interface_tes
 
 # IFB Catalog
 
+Working on the implementation of structured and linked data in the IFB resources catalog.
+
 # Survey about needs and practices concerning FAIRdata of IFB platforms in France
+
+## Purpose
+
+We are creating a survey that is aimed at evaluating the means in place to follow FAIR principles in platforms that are part of IFB.
+
+## Results
+
+Not available yet.
